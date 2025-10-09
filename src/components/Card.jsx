@@ -1,6 +1,6 @@
-import { Grid, Paper, Typography, Box, Button } from "@mui/material";
+import { Grid, Paper, Button } from "@mui/material";
 
-export default function SolutionCard({children}) {
+export default function SolutionCard({ buttonText,children}) {
   return (
 <Grid size={{ sm: 12, md: 6 }}  width={"80%"}>
           <Paper
@@ -43,7 +43,7 @@ export default function SolutionCard({children}) {
                 },
               }}
             >
-              Full Solution
+            {buttonText}
             </Button>
           </Paper>
         </Grid>

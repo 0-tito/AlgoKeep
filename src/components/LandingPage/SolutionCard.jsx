@@ -1,8 +1,8 @@
 import { Typography} from "@mui/material";
-import Card from "./Card.jsx";
-export default function SolutionCard({children}) {
+import Card from "../Card.jsx";
+export default function SolutionCard({buttonText}) {
   return (
-          <Card>
+          <Card buttonText={buttonText}>
             <Typography
               variant={"h6"}
               fontWeight={600}
